@@ -47,12 +47,12 @@ Dòng tên khách hiện dưới "Trân Trọng Kính Mời" khi khách mở b�
 - Nhà trai - xưng hô: Nhà Trai
 - Nhà trai - bố: Ông: Ngô Văn Định
 - Nhà trai - mẹ: Bà: Vũ Thị Ngà
-- Nhà trai - địa chỉ: Thôn Cống Vòng-Trung Lý, Xã Quang Hưng, Tỉnh Ninh Bình
+- Nhà trai - địa chỉ: Đội 14, Xã Trực Mỹ, Huyện Trực Ninh, Tỉnh Nam Định (Cũ)
 - Nhà gái - xưng hô: Nhà Gái
 - Nhà gái - bố: Ông: Phạm Văn Điện
 - Nhà gái - mẹ: Bà: Phan Thị Lan
-- Nhà gái - địa chỉ: Thôn 3 - TDP số 8, Xã Hải Thịnh, Tỉnh Ninh Bình
-- Lễ cưới - lời báo tin: TRÂN TRỌNG BÁO TIN | LỄ THÀNH HÔN CỦA CON CHÚNG TÔI
+- Nhà gái - địa chỉ: TDP số 8, Thị trấn Thịnh Long, Huyện Hải Hậu, Tỉnh Nam Định (Cũ)
+- Lễ cưới - lời báo tin: TRÂN TRỌNG KÍNH MỜI|QUÝ KHÁCH|ĐẾN DỰ LỄ THÀNH HÔN CỦA CHÚNG TÔI
 - Tên chú rể: Ngô Ngọc Nam
 - Tên cô dâu: Phạm Thị Trang
 - Lễ cưới - nơi cử hành: LỄ THÀNH HÔN ĐƯỢC CỬ HÀNH TẠI | TƯ GIA NHÀ TRAI
@@ -80,7 +80,7 @@ Dòng tên khách hiện dưới "Trân Trọng Kính Mời" khi khách mở b�
 "Ngày" của tiệc cưới dùng cho lịch tháng (trái tim), màn mở thiệp và nút "Thêm vào lịch". "Giờ kết thúc" chỉ dùng cho "Thêm vào lịch" (để trống = 2 tiếng sau giờ tiệc).
 
 - Tiệc cưới - tiêu đề: Bữa Tiệc Thân Mật
-- Tiệc cưới - dòng mở đầu: Một ngày nên duyên|Một đời gắn kết|Hân hoan đón tiếp quý khách|Vào lúc
+- Tiệc cưới - dòng mở đầu: Một ngày nên duyên|Một đời gắn kết|Hân hoan đón tiếp quý khách tại tư gia nhà trai|Vào lúc
 - Tiệc cưới - giờ: 18:00
 - Tiệc cưới - day_1: 22/01/2027
 - Tiệc cưới - lunar_calender_1: (Tức ngày 15 tháng 12 năm Bính Ngọ)
@@ -130,7 +130,7 @@ Khách chọn đến/không đến, số khách (bộ đếm − 1 +; "số ngư
 - Hiện nút xác nhận tham dự (có/không): có
 - Xác nhận tham dự - nút: XÁC NHẬN THAM DỰ
 - Xác nhận tham dự - tiêu đề: Xác nhận tham dự
-- Xác nhận tham dự - lời nhắn: Sự hiện diện của bạn là niềm vinh hạnh cho gia đình chúng tôi. Xin xác nhận để chúng tôi chuẩn bị chu đáo nhất.
+- Xác nhận tham dự - lời nhắn: Gia đình chúng tôi rất mong được đón tiếp quý khách trong ngày vui sắp tới. Sự hồi đáp của quý khách sẽ giúp chúng tôi chuẩn bị một buổi tiệc thật chu đáo và trọn vẹn.
 - Xác nhận tham dự - ô tên: Tên của bạn
 - Xác nhận tham dự - gợi ý ô tên: Nhập tên của bạn
 - Xác nhận tham dự - câu hỏi: Bạn sẽ đến chứ?
@@ -163,17 +163,17 @@ Mỗi tài khoản: tiêu đề, ngân hàng, số tài khoản, chủ tài kho�
 - Tài khoản 1 - mã ngân hàng: tpb
 - Tài khoản 1 - số tài khoản: 95192345899
 - Tài khoản 1 - chủ tài khoản: NGÔ NGỌC NAM
-- Tài khoản 1 - ảnh QR:
+- Tài khoản 1 - ảnh QR: anh/mung-cuoi/qr-bridge.webp
 - Tài khoản 2 - tiêu đề: Cô Dâu
 - Tài khoản 2 - ngân hàng: TPBank
 - Tài khoản 2 - mã ngân hàng: tpb
-- Tài khoản 2 - số tài khoản: 9988776655
+- Tài khoản 2 - số tài khoản: 0984710966
 - Tài khoản 2 - chủ tài khoản: PHẠM THỊ TRANG
-- Tài khoản 2 - ảnh QR:
+- Tài khoản 2 - ảnh QR: anh/mung-cuoi/qr-groom.webp
 
 ## 11. Cuối trang
 
-- Lời cảm ơn cuối trang: Sự hiện diện của quý khách|là niềm vinh hạnh của gia đình chúng tôi!|❤️❤️❤️
+- Lời cảm ơn cuối trang: Sự hiện diện của quý khách|là niềm vinh hạnh cho gia đình chúng tôi!|❤️❤️❤️
 
 ## 12. Cài đặt website
 
@@ -196,11 +196,12 @@ Thiệp nhà gái giống hệt thiệp nhà trai, **trừ các dòng dưới đ
 - Thiệp nhà gái - Tiêu đề trang: Thân Mời
 - Thiệp nhà gái - Mô tả khi chia sẻ: Thứ Bảy, 23.01.2027
 - Thiệp nhà gái - Lễ cưới - tiêu đề: Lễ Vu Quy
-- Thiệp nhà gái - Lễ cưới - lời báo tin: TRÂN TRỌNG BÁO TIN | LỄ VU QUY CỦA CON CHÚNG TÔI
+- Thiệp nhà gái - Lễ cưới - lời báo tin: TRÂN TRỌNG KÍNH MỜI|QUÝ KHÁCH|ĐẾN DỰ LỄ VU QUY CỦA CHÚNG TÔI
 - Thiệp nhà gái - Lễ cưới - nơi cử hành: LỄ VU QUY ĐƯỢC CỬ HÀNH TẠI | TƯ GIA NHÀ GÁI
 - Thiệp nhà gái - Lễ cưới - giờ: 14:00
 - Thiệp nhà gái - Lễ cưới - ngày: 23/01/2027
 - Thiệp nhà gái - Lễ cưới - âm lịch: (Tức ngày 16 tháng 12 năm Bính Ngọ)
+- Thiệp nhà gái - Tiệc cưới - dòng mở đầu: Một ngày nên duyên|Một đời gắn kết|Hân hoan đón tiếp quý khách tại tư gia nhà gái|Vào lúc
 - Thiệp nhà gái - Tiệc cưới - giờ: 17:30
 - Thiệp nhà gái - Tiệc cưới - day_1: 22/01/2027
 - Thiệp nhà gái - Tiệc cưới - lunar_calender_1: (Tức ngày 15 tháng 12 năm Bính Ngọ)
