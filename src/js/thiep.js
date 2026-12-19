@@ -30,7 +30,16 @@
     return t && t !== (CFG.khachMacDinh || '') ? t : '';
   }
   var khach = tenKhachMoi();
-  if (khach) document.querySelectorAll('[data-khach-moi]').forEach(function (el) { el.textContent = khach; });
+  if (khach) {
+    document.querySelectorAll('[data-khach-moi]').forEach(function (el) { el.textContent = khach; });
+    document.querySelectorAll('[data-loi-bao-tin]').forEach(function (el) {
+      Array.prototype.forEach.call(el.childNodes, function (node) {
+        if (node.nodeType === Node.TEXT_NODE && node.textContent.replace(/\s+/g, ' ').trim().toLowerCase() === 'quý khách') {
+          node.textContent = khach;
+        }
+      });
+    });
+  }
 
   /* ---------------------------------------------------------------- co chữ tự động theo khung (như mẫu) */
   // Tên cô dâu/chú rể: cơ sở 31px (điện thoại) / 46px (từ 768px trở lên), co lại nếu tên dài hơn 80% bề rộng thẻ.
