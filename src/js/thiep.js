@@ -30,7 +30,16 @@
     return t && t !== (CFG.khachMacDinh || '') ? t : '';
   }
   var khach = tenKhachMoi();
-  if (khach) document.querySelectorAll('[data-khach-moi]').forEach(function (el) { el.textContent = khach; });
+  if (khach) {
+    document.querySelectorAll('[data-khach-moi]').forEach(function (el) { el.textContent = khach; });
+    document.querySelectorAll('[data-loi-bao-tin]').forEach(function (el) {
+      Array.prototype.forEach.call(el.childNodes, function (node) {
+        if (node.nodeType === Node.TEXT_NODE && node.textContent.replace(/\s+/g, ' ').trim().toLowerCase() === 'quý khách') {
+          node.textContent = khach;
+        }
+      });
+    });
+  }
 
   /* ---------------------------------------------------------------- co chữ tự động theo khung (như mẫu) */
   // Tên cô dâu/chú rể: cơ sở 31px (điện thoại) / 46px (từ 768px trở lên), co lại nếu tên dài hơn 80% bề rộng thẻ.
@@ -442,6 +451,13 @@
   var xemAnhSo = 0;
   var zoom = { scale: 1, tx: 0, ty: 0 };
   var cu = { mode: 'none', startDist: 0, startScale: 1, startTx: 0, startTy: 0, startX: 0, startY: 0, lastTap: 0, x: null, f: null };
+  if (typeof anhAlbum !== 'undefined') {
+    anhAlbum.forEach(function (el) {
+      var anhGoc = new Image();
+      anhGoc.decoding = 'sync';
+      anhGoc.src = el.querySelector('img').src;
+    });
+  }
   function moDialog(d) {
     if (!d) return;
     if (d.showModal) { if (!d.open) d.showModal(); } else d.setAttribute('open', '');
