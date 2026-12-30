@@ -1,5 +1,5 @@
 {
-  "name": "wedding-invitation",
+  "name": "lovestory",
   "version": "1.0.0",
   "private": true,
   "description": "A wedding invitation website built with React and deployed on Cloudflare Workers",
