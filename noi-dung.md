@@ -38,7 +38,7 @@ Dòng tên khách hiện dưới "Trân Trọng Kính Mời" khi khách mở b�
 - Đầu trang - dòng trên: The Wedding Of
 - Tên gọi chú rể: Ngọc Nam
 - Tên gọi cô dâu: Phạm Trang
-- Ảnh bìa: anh/anh-cuoi/01-anh-bia.webp
+- Ảnh bìa: anh/anh-cuoi/QBX_6647.webp
 - Ảnh bìa - vị trí cắt: center center
 
 ## 4. Thông Tin Cưới
@@ -57,7 +57,7 @@ Dòng tên khách hiện dưới "Trân Trọng Kính Mời" khi khách mở b�
 - Tên cô dâu: Phạm Thị Trang
 - Lễ cưới - nơi cử hành: LỄ THÀNH HÔN ĐƯỢC CỬ HÀNH TẠI | TƯ GIA NHÀ TRAI
 - Lễ cưới - chữ vào lúc: VÀO LÚC
-- Lễ cưới - giờ: 09:00
+- Lễ cưới - giờ: 13:00
 - Lễ cưới - ngày: 23/01/2027
 - Lễ cưới - âm lịch: (Tức ngày 16 tháng 12 năm Bính Ngọ)
 
@@ -66,14 +66,15 @@ Dòng tên khách hiện dưới "Trân Trọng Kính Mời" khi khách mở b�
 Ảnh xếp vòng kiểu 3D, đánh số theo thứ tự hiện. Thêm ảnh thì thêm dòng `- Album ảnh 09: …` (tối đa 30). Ảnh dọc hay ngang đều được, khung tự theo tỉ lệ ảnh.
 
 - Album - tiêu đề: Album Ảnh
-- Album ảnh 01: anh/album/01.webp
-- Album ảnh 02: anh/album/02.webp
-- Album ảnh 03: anh/album/03.webp
-- Album ảnh 04: anh/album/04.webp
-- Album ảnh 05: anh/album/05.webp
-- Album ảnh 06: anh/album/06.webp
-- Album ảnh 07: anh/album/07.webp
-- Album ảnh 08: anh/album/08.webp
+- Album ảnh 01: anh/album/QBX_7239.jpg
+- Album ảnh 02: anh/album/QBX_6999.jpg
+- Album ảnh 03: anh/album/QBX_6955.jpg
+- Album ảnh 04: anh/album/QBX_6498.jpg
+- Album ảnh 05: anh/album/QBX_7457.jpg
+- Album ảnh 06: anh/album/QBX_5812.jpg
+- Album ảnh 07: anh/album/QBX_5667.jpg
+- Album ảnh 08: anh/album/QBX_7724.jpg
+- Album ảnh 09: anh/album/QBX_7877.jpg
 
 ## 6. Bữa Tiệc Thân Mật
 
@@ -163,13 +164,13 @@ Mỗi tài khoản: tiêu đề, ngân hàng, số tài khoản, chủ tài kho�
 - Tài khoản 1 - mã ngân hàng: tpb
 - Tài khoản 1 - số tài khoản: 95192345899
 - Tài khoản 1 - chủ tài khoản: NGÔ NGỌC NAM
-- Tài khoản 1 - ảnh QR: anh/mung-cuoi/qr-bridge.webp
+- Tài khoản 1 - ảnh QR: anh/mung-cuoi/qr-bridge.jpg
 - Tài khoản 2 - tiêu đề: Cô Dâu
 - Tài khoản 2 - ngân hàng: TPBank
 - Tài khoản 2 - mã ngân hàng: tpb
 - Tài khoản 2 - số tài khoản: 0984710966
 - Tài khoản 2 - chủ tài khoản: PHẠM THỊ TRANG
-- Tài khoản 2 - ảnh QR: anh/mung-cuoi/qr-groom.webp
+- Tài khoản 2 - ảnh QR: anh/mung-cuoi/qr-groom.jpg
 
 ## 11. Cuối trang
 
@@ -198,7 +199,7 @@ Thiệp nhà gái giống hệt thiệp nhà trai, **trừ các dòng dưới đ
 - Thiệp nhà gái - Lễ cưới - tiêu đề: Lễ Vu Quy
 - Thiệp nhà gái - Lễ cưới - lời báo tin: TRÂN TRỌNG KÍNH MỜI|QUÝ KHÁCH|ĐẾN DỰ LỄ VU QUY CỦA CHÚNG TÔI
 - Thiệp nhà gái - Lễ cưới - nơi cử hành: LỄ VU QUY ĐƯỢC CỬ HÀNH TẠI | TƯ GIA NHÀ GÁI
-- Thiệp nhà gái - Lễ cưới - giờ: 14:00
+- Thiệp nhà gái - Lễ cưới - giờ: 13:00
 - Thiệp nhà gái - Lễ cưới - ngày: 23/01/2027
 - Thiệp nhà gái - Lễ cưới - âm lịch: (Tức ngày 16 tháng 12 năm Bính Ngọ)
 - Thiệp nhà gái - Tiệc cưới - dòng mở đầu: Một ngày nên duyên|Một đời gắn kết|Hân hoan đón tiếp quý khách tại tư gia nhà gái|Vào lúc

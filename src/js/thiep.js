@@ -451,6 +451,13 @@
   var xemAnhSo = 0;
   var zoom = { scale: 1, tx: 0, ty: 0 };
   var cu = { mode: 'none', startDist: 0, startScale: 1, startTx: 0, startTy: 0, startX: 0, startY: 0, lastTap: 0, x: null, f: null };
+  if (typeof anhAlbum !== 'undefined') {
+    anhAlbum.forEach(function (el) {
+      var anhGoc = new Image();
+      anhGoc.decoding = 'sync';
+      anhGoc.src = el.querySelector('img').src;
+    });
+  }
   function moDialog(d) {
     if (!d) return;
     if (d.showModal) { if (!d.open) d.showModal(); } else d.setAttribute('open', '');
